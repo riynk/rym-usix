@@ -4,16 +4,16 @@
   <br />
   <br />
 
-  <a href="https://github.com/Shreyanshh071/RYM-USIX/releases/latest"><img src="https://img.shields.io/badge/Download-Android%20APK-3DDC84?style=for-the-badge&logo=android&logoColor=white" height="42" alt="Download for Android" /></a>
-  <a href="https://github.com/Shreyanshh071/RYM-USIX/releases/tag/windows-v1.0.1"><img src="https://img.shields.io/badge/Download-Windows-0078D4?style=for-the-badge" height="42" alt="Download for Windows" /></a>
-  <a href="https://github.com/Shreyanshh071/RYM-USIX/releases/tag/v1.0.1-macos"><img src="https://img.shields.io/badge/Download-macOS%20(beta)-111111?style=for-the-badge&logo=apple&logoColor=white" height="42" alt="Download for macOS" /></a>
+  <a href="https://github.com/riynk/rym-usix/releases/latest"><img src="https://img.shields.io/badge/Download-Android%20APK-3DDC84?style=for-the-badge&logo=android&logoColor=white" height="42" alt="Download for Android" /></a>
+  <a href="https://github.com/riynk/rym-usix/releases/tag/windows-v1.0.1"><img src="https://img.shields.io/badge/Download-Windows-0078D4?style=for-the-badge" height="42" alt="Download for Windows" /></a>
+  <a href="https://github.com/riynk/rym-usix/releases/tag/v1.0.1-macos"><img src="https://img.shields.io/badge/Download-macOS%20(beta)-111111?style=for-the-badge&logo=apple&logoColor=white" height="42" alt="Download for macOS" /></a>
   <br />
   <a href="https://discord.gg/nPUZBWcyuQ"><img src="https://img.shields.io/badge/Join%20the-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" height="42" alt="Join the RYM-USIX Discord" /></a>
 
   <br />
   <br />
 
-  ![GitHub release (latest by date)](https://img.shields.io/github/v/release/Shreyanshh071/RYM-USIX?style=for-the-badge&color=8A2BE2)
+  ![GitHub release (latest by date)](https://img.shields.io/github/v/release/riynk/rym-usix?style=for-the-badge&color=8A2BE2)
   ![APK Size](https://img.shields.io/badge/APK%20Size-41%20MB%20(Universal)-32CD32?style=for-the-badge&logo=android&logoColor=white)
   ![Platform](https://img.shields.io/badge/Platform-Android%207.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)
   ![Kotlin](https://img.shields.io/badge/Kotlin-2.0-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
@@ -64,9 +64,9 @@ RYM-USIX brings syllable-synced lyrics from 14 sources to Android, Windows and m
 
 | Platform | Download | Notes |
 | :--- | :--- | :--- |
-| **Android** | [RYM-USIX-v1.1.4.3-universal.apk](https://github.com/Shreyanshh071/RYM-USIX/releases/latest) | Android 7.0+ · [Release notes](docs/release-notes-v1.1.4.3.md) |
-| **Windows** | [RYM-USIX-1.0.1.msi](https://github.com/Shreyanshh071/RYM-USIX/releases/tag/windows-v1.0.1) | Installer · updates itself from Settings → Updates |
-| **macOS** | [RYM-USIX-1.0.1.dmg](https://github.com/Shreyanshh071/RYM-USIX/releases/tag/v1.0.1-macos) | Beta |
+| **Android** | [RYM-USIX-v1.1.4.3-universal.apk](https://github.com/riynk/rym-usix/releases/latest) | Android 7.0+ · [Release notes](docs/release-notes-v1.1.4.3.md) |
+| **Windows** | [RYM-USIX-1.0.1.msi](https://github.com/riynk/rym-usix/releases/tag/windows-v1.0.1) | Installer · updates itself from Settings → Updates |
+| **macOS** | [RYM-USIX-1.0.1.dmg](https://github.com/riynk/rym-usix/releases/tag/v1.0.1-macos) | Beta |
 
 The APK (~41 MB) supports Android 7.0+ devices with `arm64-v8a`, `armeabi-v7a`, `x86`, or `x86_64` CPUs — one download works on all of them.
 
@@ -351,7 +351,7 @@ The app itself — native **Jetpack Compose** and **AndroidX Media3**, shrunk wi
 <summary><b>Which APK should I download? Do I need to know my phone's CPU architecture?</b></summary>
 <br>
 
-Download `RYM-USIX-v1.1.4.3-universal.apk` from the [latest release](https://github.com/Shreyanshh071/RYM-USIX/releases/latest). It supports Android 7.0+ devices using `arm64-v8a`, `armeabi-v7a`, `x86`, or `x86_64`; you do not need to choose a separate APK for those CPUs.
+Download `RYM-USIX-v1.1.4.3-universal.apk` from the [latest release](https://github.com/riynk/rym-usix/releases/latest). It supports Android 7.0+ devices using `arm64-v8a`, `armeabi-v7a`, `x86`, or `x86_64`; you do not need to choose a separate APK for those CPUs.
 </details>
 
 <details>
