@@ -297,13 +297,13 @@ compose.desktop {
             // jdeps can't see) and java.naming.
             // jdk.httpserver: the local stream relay (LocalStreamRelay).
             modules("java.instrument", "java.net.http", "java.sql", "jdk.dynalink", "jdk.unsupported", "jdk.crypto.ec", "java.naming", "jdk.httpserver", "jdk.localedata")
-            packageName = "Auralis"
+            packageName = "RYM-USIX"
             // The owner controls version bumps; keep Windows independent of Android's version.
             packageVersion = windowsVersion
-            description = "Auralis music player"
-            vendor = "Auralis"
+            description = "RYM-USIX music player"
+            vendor = "RYM-USIX"
             windows {
-                menuGroup = "Auralis"
+                menuGroup = "RYM-USIX"
                 shortcut = true
                 perUserInstall = true
                 // Fixed forever: Windows uses it to recognise newer installers as upgrades.

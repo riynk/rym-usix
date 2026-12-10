@@ -1,8 +1,8 @@
 package com.auralis.music.windows.wrapped
 
 private val strings = mapOf(
-    "auralis" to "Auralis",
-    "auralis_wrapped_x" to "Auralis Wrapped %1\$s",
+    "auralis" to "RYM-USIX",
+    "auralis_wrapped_x" to "RYM-USIX Wrapped %1\$s",
     "but_you_definitely_listened_to_d_minutes" to "But you definitely listened to **%d minutes** of music.",
     "close" to "Close",
     "close_wrapped" to "Close wrapped",
@@ -14,7 +14,7 @@ private val strings = mapOf(
     "no_data" to "No data",
     "nothing_to_wrap_yet" to "NOTHING TO WRAP YET",
     "playlist_saved" to "Playlist saved",
-    "see_you_next_year_on_auralis" to "See you next year on Auralis",
+    "see_you_next_year_on_auralis" to "See you next year on RYM-USIX",
     "thank_you_for_listening" to "Thank you for listening",
     "unique_albums" to "unique albums",
     "unique_artists" to "unique artists",
@@ -54,7 +54,7 @@ private val strings = mapOf(
     "wrapped_tease_20" to "Certified Stress Tester.",
     "wrapped_tease_3" to "Busy schedule this year?",
     "wrapped_tease_4" to "Silence is golden, they say...",
-    "wrapped_tease_5" to "It seems like you found Auralis recently...",
+    "wrapped_tease_5" to "It seems like you found RYM-USIX recently...",
     "wrapped_tease_6" to "You have a life outside of music.",
     "wrapped_tease_7" to "Not too quiet, not too loud.",
     "wrapped_tease_8" to "A casual stop on your journey.",
