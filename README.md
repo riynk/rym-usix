@@ -1,39 +1,39 @@
 <div align="center">
-  <img src="docs/banner.jpg" width="100%" alt="Auralis — your music with syllable-synced lyrics, for Android, Windows and macOS" />
+  <img src="docs/banner.jpg" width="100%" alt="RYM-USIX — your music with syllable-synced lyrics, for Android, Windows and macOS" />
 
   <br />
   <br />
 
-  <a href="https://github.com/Shreyanshh071/Auralis/releases/latest"><img src="https://img.shields.io/badge/Download-Android%20APK-3DDC84?style=for-the-badge&logo=android&logoColor=white" height="42" alt="Download for Android" /></a>
-  <a href="https://github.com/Shreyanshh071/Auralis/releases/tag/windows-v1.0.1"><img src="https://img.shields.io/badge/Download-Windows-0078D4?style=for-the-badge" height="42" alt="Download for Windows" /></a>
-  <a href="https://github.com/Shreyanshh071/Auralis/releases/tag/v1.0.1-macos"><img src="https://img.shields.io/badge/Download-macOS%20(beta)-111111?style=for-the-badge&logo=apple&logoColor=white" height="42" alt="Download for macOS" /></a>
+  <a href="https://github.com/Shreyanshh071/RYM-USIX/releases/latest"><img src="https://img.shields.io/badge/Download-Android%20APK-3DDC84?style=for-the-badge&logo=android&logoColor=white" height="42" alt="Download for Android" /></a>
+  <a href="https://github.com/Shreyanshh071/RYM-USIX/releases/tag/windows-v1.0.1"><img src="https://img.shields.io/badge/Download-Windows-0078D4?style=for-the-badge" height="42" alt="Download for Windows" /></a>
+  <a href="https://github.com/Shreyanshh071/RYM-USIX/releases/tag/v1.0.1-macos"><img src="https://img.shields.io/badge/Download-macOS%20(beta)-111111?style=for-the-badge&logo=apple&logoColor=white" height="42" alt="Download for macOS" /></a>
   <br />
-  <a href="https://discord.gg/nPUZBWcyuQ"><img src="https://img.shields.io/badge/Join%20the-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" height="42" alt="Join the Auralis Discord" /></a>
+  <a href="https://discord.gg/nPUZBWcyuQ"><img src="https://img.shields.io/badge/Join%20the-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" height="42" alt="Join the RYM-USIX Discord" /></a>
 
   <br />
   <br />
 
-  ![GitHub release (latest by date)](https://img.shields.io/github/v/release/Shreyanshh071/Auralis?style=for-the-badge&color=8A2BE2)
+  ![GitHub release (latest by date)](https://img.shields.io/github/v/release/Shreyanshh071/RYM-USIX?style=for-the-badge&color=8A2BE2)
   ![APK Size](https://img.shields.io/badge/APK%20Size-41%20MB%20(Universal)-32CD32?style=for-the-badge&logo=android&logoColor=white)
   ![Platform](https://img.shields.io/badge/Platform-Android%207.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)
   ![Kotlin](https://img.shields.io/badge/Kotlin-2.0-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
   ![Compose](https://img.shields.io/badge/Jetpack-Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
   ![License](https://img.shields.io/badge/License-GPL--3.0-blue?style=for-the-badge)
-  [![Buy Me A Chai](https://img.shields.io/badge/Buy%20Me%20A%20Chai-☕-orange?style=for-the-badge&logo=coffeescript&logoColor=white)](https://www.buymeachai.in/shreyanshh071)
+  [![Buy Me A Chai](https://img.shields.io/badge/Buy%20Me%20A%20Chai-☕-orange?style=for-the-badge&logo=coffeescript&logoColor=white)](https://www.buymeachai.in/riynk)
 
   <br />
 
-  **Auralis** is an ad-free music player that streams from YouTube Music — built natively with **Jetpack Compose** and **AndroidX Media3** on Android, and **Compose Multiplatform** on Windows and macOS.
+  **RYM-USIX** is an ad-free music player that streams from YouTube Music — built natively with **Jetpack Compose** and **AndroidX Media3** on Android, and **Compose Multiplatform** on Windows and macOS.
 
   <br />
 
-  [Website](https://auralis-self-nu.vercel.app) • [Download](#-download) • [Discord](https://discord.gg/nPUZBWcyuQ) • [Screenshots](#-screenshots) • [Features](#-key-features) • [FAQ](#-frequently-asked-questions-faq) • [Tech Stack](#%EF%B8%8F-architecture--tech-stack) • [Credits](#-credits) • [Sponsor](#-sponsor-this-project)
+  [Website](https://github.com/riynk/rym-usix) • [Download](#-download) • [Discord](https://discord.gg/nPUZBWcyuQ) • [Screenshots](#-screenshots) • [Features](#-key-features) • [FAQ](#-frequently-asked-questions-faq) • [Tech Stack](#%EF%B8%8F-architecture--tech-stack) • [Credits](#-credits) • [Sponsor](#-sponsor-this-project)
 
 </div>
 
-## Why Auralis?
+## Why RYM-USIX?
 
-Auralis brings syllable-synced lyrics from 14 sources to Android, Windows and macOS, alongside a shared desktop experience across both operating systems. Move playback between phone and PC with Auralis Connect, or listen in sync with friends using Listen Together. Spotify Canvas and animated covers bring motion to the player, while Liquid Glass gives the interface a translucent look.
+RYM-USIX brings syllable-synced lyrics from 14 sources to Android, Windows and macOS, alongside a shared desktop experience across both operating systems. Move playback between phone and PC with RYM-USIX Connect, or listen in sync with friends using Listen Together. Spotify Canvas and animated covers bring motion to the player, while Liquid Glass gives the interface a translucent look.
 
 > [!WARNING]
 > **Regional Restriction** — If YouTube Music is unavailable in your region, this app will not work without a VPN or proxy connecting to a supported region.
@@ -64,9 +64,9 @@ Auralis brings syllable-synced lyrics from 14 sources to Android, Windows and ma
 
 | Platform | Download | Notes |
 | :--- | :--- | :--- |
-| **Android** | [Auralis-v1.1.4.3-universal.apk](https://github.com/Shreyanshh071/Auralis/releases/latest) | Android 7.0+ · [Release notes](docs/release-notes-v1.1.4.3.md) |
-| **Windows** | [Auralis-1.0.1.msi](https://github.com/Shreyanshh071/Auralis/releases/tag/windows-v1.0.1) | Installer · updates itself from Settings → Updates |
-| **macOS** | [Auralis-1.0.1.dmg](https://github.com/Shreyanshh071/Auralis/releases/tag/v1.0.1-macos) | Beta |
+| **Android** | [RYM-USIX-v1.1.4.3-universal.apk](https://github.com/Shreyanshh071/RYM-USIX/releases/latest) | Android 7.0+ · [Release notes](docs/release-notes-v1.1.4.3.md) |
+| **Windows** | [RYM-USIX-1.0.1.msi](https://github.com/Shreyanshh071/RYM-USIX/releases/tag/windows-v1.0.1) | Installer · updates itself from Settings → Updates |
+| **macOS** | [RYM-USIX-1.0.1.dmg](https://github.com/Shreyanshh071/RYM-USIX/releases/tag/v1.0.1-macos) | Beta |
 
 The APK (~41 MB) supports Android 7.0+ devices with `arm64-v8a`, `armeabi-v7a`, `x86`, or `x86_64` CPUs — one download works on all of them.
 
@@ -75,11 +75,11 @@ The APK (~41 MB) supports Android 7.0+ devices with `arm64-v8a`, `armeabi-v7a`, 
 ## 📸 Screenshots
 
 <div align="center">
-  <img src="docs/showcase-strip.svg" width="100%" alt="Auralis screens scrolling by: lyrics, players, artist pages, Listen Together, library, recognition, stats and Wrapped" />
+  <img src="docs/showcase-strip.svg" width="100%" alt="RYM-USIX screens scrolling by: lyrics, players, artist pages, Listen Together, library, recognition, stats and Wrapped" />
 </div>
 
 <div align="center">
-  <img src="docs/readme/pc-home.jpg" width="100%" alt="Auralis desktop home, with recommendations and the now-playing panel" /><br />
+  <img src="docs/readme/pc-home.jpg" width="100%" alt="RYM-USIX desktop home, with recommendations and the now-playing panel" /><br />
   <sub><b>Desktop · Home and Now Playing</b></sub>
 </div>
 
@@ -117,8 +117,8 @@ The APK (~41 MB) supports Android 7.0+ devices with `arm64-v8a`, `armeabi-v7a`, 
         <sub><b>Library</b></sub>
       </td>
       <td align="center" width="25%">
-        <img src="docs/screenshots/wrapped.jpg" alt="Auralis Wrapped" width="100%" /><br />
-        <sub><b>Auralis Wrapped</b></sub>
+        <img src="docs/screenshots/wrapped.jpg" alt="RYM-USIX Wrapped" width="100%" /><br />
+        <sub><b>RYM-USIX Wrapped</b></sub>
       </td>
       <td align="center" width="25%">
         <img src="docs/screenshots/stats.jpg" alt="Listening Stats" width="100%" /><br />
@@ -162,7 +162,7 @@ The APK (~41 MB) supports Android 7.0+ devices with `arm64-v8a`, `armeabi-v7a`, 
 </td>
 <td align="center" width="33%" valign="top">
 <h3>🔁</h3>
-<b>Auralis Connect</b><br />
+<b>RYM-USIX Connect</b><br />
 <sub>Move playback between your phone and PC, and control either one from the other.</sub>
 </td>
 </tr>
@@ -180,7 +180,7 @@ The APK (~41 MB) supports Android 7.0+ devices with `arm64-v8a`, `armeabi-v7a`, 
 <td align="center" width="33%" valign="top">
 <h3>💜</h3>
 <b>Your library, everywhere</b><br />
-<sub>Import playlists from Spotify, YouTube Music, Deezer, Tidal and Amazon Music, and sync your library with your Auralis account.</sub>
+<sub>Import playlists from Spotify, YouTube Music, Deezer, Tidal and Amazon Music, and sync your library with your RYM-USIX account.</sub>
 </td>
 </tr>
 <tr>
@@ -232,12 +232,12 @@ The APK (~41 MB) supports Android 7.0+ devices with `arm64-v8a`, `armeabi-v7a`, 
 #### Together & Accounts
 
 - **Listen Together** — join a room with a code and hear the same song with friends.
-- **Auralis Connect** — move your music between your phone and PC, and control playback from either one.
+- **RYM-USIX Connect** — move your music between your phone and PC, and control playback from either one.
 - **Spotify integration** — sign in to bring over your playlists and Liked Songs.
 - **Playlist import** for Spotify, YouTube Music, Deezer, Tidal and Amazon Music, plus automatic library import.
 - **Discord Rich Presence** — show your song, artist, cover and progress.
 - **Listening stats** — real listening time, top songs, top artists and Wrapped.
-- **Cloud sync** — back up your likes, playlists, artists and stats with your Auralis account.
+- **Cloud sync** — back up your likes, playlists, artists and stats with your RYM-USIX account.
 
 </td>
 <td valign="top" width="50%">
@@ -259,7 +259,7 @@ The APK (~41 MB) supports Android 7.0+ devices with `arm64-v8a`, `armeabi-v7a`, 
 - **Three player designs** — New, Old and Immersive.
 - **Artwork-driven colours** — the player takes its colours from the current song.
 - **High-resolution artwork** and smooth motion on 90/120 Hz displays.
-- **In-app updates** — download new versions right inside Auralis.
+- **In-app updates** — download new versions right inside RYM-USIX.
 
 </td>
 </tr>
@@ -276,7 +276,7 @@ The APK (~41 MB) supports Android 7.0+ devices with `arm64-v8a`, `armeabi-v7a`, 
 | **UI & Presentation** | [Jetpack Compose](https://developer.android.com/jetpack/compose) (Android) & [Compose Multiplatform](https://www.jetbrains.com/lp/compose-multiplatform/) (Desktop: Windows & macOS), [Material 3](https://m3.material.io/), [Haze Blur](https://github.com/chrisbanes/haze), [Coil 2.7](https://coil-kt.github.io/coil/) |
 | **Audio Engine** | [AndroidX Media3](https://developer.android.com/media/media3) (`ExoPlayer`) on Android, libVLC / VLCJ on Desktop |
 | **Concurrency & Reactive** | [Kotlin Coroutines](https://kotlinlang.org/docs/coroutines-overview.html), [StateFlow & SharedFlow](https://developer.android.com/kotlin/flow) |
-| **Local Persistence** | [Room Database](https://developer.android.com/training/data-storage/room) (`AuralisDatabase`), [AndroidX DataStore](https://developer.android.com/topic/libraries/architecture/datastore) |
+| **Local Persistence** | [Room Database](https://developer.android.com/training/data-storage/room) (`RYM-USIXDatabase`), [AndroidX DataStore](https://developer.android.com/topic/libraries/architecture/datastore) |
 | **Networking & Extraction** | [OkHttp 4](https://square.github.io/okhttp/), Custom InnerTube Web Client, NewPipe Extractor |
 | **Backend & Sync** | [Firebase Auth](https://firebase.google.com/products/auth), [Cloud Firestore](https://firebase.google.com/products/firestore), Google Sign-In |
 | **Discord** | [Discord Social SDK](https://discord.com/developers/docs/discord-social-sdk/overview) (Rich Presence) |
@@ -289,7 +289,7 @@ The APK (~41 MB) supports Android 7.0+ devices with `arm64-v8a`, `armeabi-v7a`, 
 <summary><b>Show the folder layout</b></summary>
 
 ```
-Auralis/
+RYM-USIX/
 ├── android/
 │   └── app/
 │       ├── src/main/
@@ -301,10 +301,10 @@ Auralis/
 │       │   │   │   ├── network/        # InnerTubeClient, LyricsClient, Spotify/YT Importers
 │       │   │   │   ├── parser/         # LRC & TTML timestamp parsers, LyricsMatcher
 │       │   │   │   ├── repository/     # Repository implementations
-│       │   │   │   ├── service/        # AuralisAudioPlayer, YouTubeAudioEngine
+│       │   │   │   ├── service/        # RYM-USIXAudioPlayer, YouTubeAudioEngine
 │       │   │   │   └── sync/           # ListenTogetherManager & Math Engine
 │       │   │   ├── domain/             # Domain Models, Auth & Interfaces
-│       │   │   ├── service/            # AuralisMediaService (Media3 Session & Deck)
+│       │   │   ├── service/            # RYM-USIXMediaService (Media3 Session & Deck)
 │       │   │   ├── ui/                 # Jetpack Compose UI
 │       │   │   │   ├── components/     # Reusable UI Cards, Modals, Pills
 │       │   │   │   ├── home/           # HomeScreen, SpeedDial & Sections
@@ -351,11 +351,11 @@ The app itself — native **Jetpack Compose** and **AndroidX Media3**, shrunk wi
 <summary><b>Which APK should I download? Do I need to know my phone's CPU architecture?</b></summary>
 <br>
 
-Download `Auralis-v1.1.4.3-universal.apk` from the [latest release](https://github.com/Shreyanshh071/Auralis/releases/latest). It supports Android 7.0+ devices using `arm64-v8a`, `armeabi-v7a`, `x86`, or `x86_64`; you do not need to choose a separate APK for those CPUs.
+Download `RYM-USIX-v1.1.4.3-universal.apk` from the [latest release](https://github.com/Shreyanshh071/RYM-USIX/releases/latest). It supports Android 7.0+ devices using `arm64-v8a`, `armeabi-v7a`, `x86`, or `x86_64`; you do not need to choose a separate APK for those CPUs.
 </details>
 
 <details>
-<summary><b>How does Auralis recommend music for brand-new users?</b></summary>
+<summary><b>How does RYM-USIX recommend music for brand-new users?</b></summary>
 <br>
 
 Fresh installs start with a starter set of songs from curated artists (*Tame Impala, Kanye West, Karan Aujla, Radiohead, KR$NA, Arijit Singh, KK, Shreya Ghoshal, Atif Aslam*) with non-music noise spam filtered out. Once you start listening, recommendations adapt to what you actually play.
@@ -363,17 +363,17 @@ Fresh installs start with a starter set of songs from curated artists (*Tame Imp
 
 <br />
 
-> 🌐 **Have more questions?** Visit our official website & help center at **[auralis-self-nu.vercel.app/#faq](https://auralis-self-nu.vercel.app/#faq)** for additional FAQs, setup guides, and feature walkthroughs — or ask the community on **[Discord](https://discord.gg/nPUZBWcyuQ)**.
+> 🌐 **Have more questions?** Visit our official website & help center at **[github.com/riynk/rym-usix/#faq](https://github.com/riynk/rym-usix/#faq)** for additional FAQs, setup guides, and feature walkthroughs — or ask the community on **[Discord](https://discord.gg/nPUZBWcyuQ)**.
 
 ---
 
 ## 🙏 Credits
 
-Auralis is built on the work of many people. Thank you to all of them.
+RYM-USIX is built on the work of many people. Thank you to all of them.
 
 **Lyrics**
 
-- **[Spicy Lyrics](https://github.com/Spikerko/spicy-lyrics)** by Spikerko — syllable-synced lyrics, and the inspiration for the Spicy lyric style in Auralis.
+- **[Spicy Lyrics](https://github.com/Spikerko/spicy-lyrics)** by Spikerko — syllable-synced lyrics, and the inspiration for the Spicy lyric style in RYM-USIX.
 - **[Better Lyrics](https://github.com/better-lyrics/better-lyrics)**, **[Unison](https://unison.boidu.dev)**, **[LyricsPlus](https://github.com/ibratabian17/LyricsPlus)** and **[Paxsenix](https://lyrics.paxsenix.org)** — word-synced lyrics.
 - **[AMLL TTML Database](https://github.com/amll-dev/amll-ttml-db)** — community-made word-synced lyrics.
 - **[LRCLIB](https://lrclib.net)** — open, community-synced lyrics.
@@ -400,9 +400,9 @@ All lyrics, artwork and trademarks belong to their respective owners.
 
 ## 💖 Sponsor This Project
 
-If you love using **Auralis** and want to support its ongoing development:
+If you love using **RYM-USIX** and want to support its ongoing development:
 
-[![Buy Me A Chai](https://img.shields.io/badge/Buy%20Me%20A%20Chai-☕-orange?style=for-the-badge&logo=coffeescript&logoColor=white)](https://www.buymeachai.in/shreyanshh071)
+[![Buy Me A Chai](https://img.shields.io/badge/Buy%20Me%20A%20Chai-☕-orange?style=for-the-badge&logo=coffeescript&logoColor=white)](https://www.buymeachai.in/riynk)
 
 Your support helps keep the project fast, 100% ad-free, open-source, and constantly improving!
 
@@ -413,4 +413,4 @@ Your support helps keep the project fast, 100% ad-free, open-source, and constan
 This project is free and open-source software licensed under the **[GNU General Public License v3.0 (GPL-3.0)](LICENSE)**.
 You are free to use, modify, and distribute this software under the terms and copyleft protections of the GPL-3.0 license.
 
-> **Closed-source components:** the release APK also includes Google's Firebase SDKs (sign-in, backup, update notifications) and Discord's official Social SDK (Rich Presence). The Discord SDK can't be redistributed, so it isn't in this repository; to build Auralis yourself, add it locally as described in `.gitignore`.
+> **Closed-source components:** the release APK also includes Google's Firebase SDKs (sign-in, backup, update notifications) and Discord's official Social SDK (Rich Presence). The Discord SDK can't be redistributed, so it isn't in this repository; to build RYM-USIX yourself, add it locally as described in `.gitignore`.
