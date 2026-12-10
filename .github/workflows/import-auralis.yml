@@ -1,0 +1,51 @@
+name: Import Auralis source
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/import-auralis.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: import-auralis-main
+  cancel-in-progress: false
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout destination repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Download and extract Auralis
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl --fail --location --retry 3 \
+            "https://github.com/Shreyanshh071/Auralis/archive/refs/heads/main.zip" \
+            --output /tmp/auralis.zip
+          mkdir -p /tmp/auralis-src
+          unzip -q /tmp/auralis.zip -d /tmp/auralis-src
+          source_dir="$(find /tmp/auralis-src -mindepth 1 -maxdepth 1 -type d | head -n 1)"
+          test -n "$source_dir"
+          cp -a "$source_dir"/. .
+
+      - name: Commit imported source as riynk
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "riynk"
+          git config user.email "riynkazis@gmail.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No source changes to commit."
+            exit 0
+          fi
+          git commit -m "Import Auralis source"
+          git push origin HEAD:main
