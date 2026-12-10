@@ -1,15 +1,15 @@
 package com.auralis.music.ui.components
 
-import android.animation.Animator
-import android.animation.AnimatorListenerAdapter
 import android.animation.ValueAnimator
 import android.content.Context
+import android.graphics.drawable.Animatable2
+import android.graphics.drawable.AnimatedVectorDrawable
+import android.graphics.drawable.Drawable
 import android.os.Build
 import android.os.SystemClock
 import android.provider.Settings
 import android.view.Gravity
 import android.view.ViewGroup
-import android.view.animation.DecelerateInterpolator
 import android.widget.FrameLayout
 import android.widget.ImageView
 import com.auralis.music.R
@@ -17,7 +17,7 @@ import com.auralis.music.R
 /** Start Compose's entrance when the native launch cover has actually gone away. */
 val LocalLaunchContentVisible = androidx.compose.runtime.staticCompositionLocalOf { true }
 
-/** Keeps the mascot visible over the first expensive app frame, then hands off cleanly. */
+/** RenderThread draws the mark first; the finished mark covers the first expensive app frame. */
 internal class LaunchLogoView(
     context: Context,
     private val onDrawingComplete: (() -> Unit)? = null,
@@ -29,8 +29,10 @@ internal class LaunchLogoView(
     },
     private val onRemoved: () -> Unit
 ) : FrameLayout(context) {
+    private val mark = (context.getDrawable(R.drawable.launch_mark_animated) as AnimatedVectorDrawable).mutate()
+        as AnimatedVectorDrawable
     private val icon = ImageView(context).apply {
-        setImageResource(R.drawable.launch_mark)
+        setImageDrawable(mark)
         scaleType = ImageView.ScaleType.FIT_CENTER
     }
     private var requested = false
@@ -42,7 +44,6 @@ internal class LaunchLogoView(
     private var scale = 1f
     private var completedAt = 0L
     private var cancelStartFrame: (() -> Unit)? = null
-    private var markAnimation: ValueAnimator? = null
     private val removeOverlay = Runnable { (parent as? ViewGroup)?.removeView(this) }
     private val finishDrawing = Runnable { completeDrawing() }
     private val fadeOverlay = Runnable { fadeIfReady() }
@@ -52,37 +53,17 @@ internal class LaunchLogoView(
             scale = animationScale().let { if (it.isFinite()) it.coerceAtLeast(0f) else 1f }
             if (scale == 0f) {
                 icon.setImageResource(R.drawable.launch_mark_complete)
-                icon.alpha = 1f
-                icon.scaleX = 1f
-                icon.scaleY = 1f
-                // Reduced motion still presents the complete mascot immediately.
+                // Reduced motion still presents the complete identity, rather than just three dots.
                 postDelayed(finishDrawing, 160L)
             } else {
-                icon.alpha = 0.88f
-                icon.scaleX = 0.94f
-                icon.scaleY = 0.94f
-                val duration = (850L * scale.coerceAtLeast(0.01f)).toLong()
-                markAnimation = ValueAnimator.ofFloat(0f, 1f).apply {
-                    this.duration = duration
-                    interpolator = DecelerateInterpolator()
-                    addUpdateListener { animator ->
-                        val progress = animator.animatedValue as Float
-                        icon.alpha = 0.88f + (0.12f * progress)
-                        val size = 0.94f + (0.06f * progress)
-                        icon.scaleX = size
-                        icon.scaleY = size
-                    }
-                    addListener(object : AnimatorListenerAdapter() {
-                        override fun onAnimationEnd(animation: Animator) {
-                            completeDrawing()
-                        }
-                    })
-                    start()
-                }
-                // A missing animator callback must still reveal the finished mascot.
-                postDelayed(finishDrawing, duration + 1_000L)
+                mark.start()
+                // A missing platform callback must show the final mark, never cut off its drawing.
+                postDelayed(finishDrawing, (850L * scale.coerceAtLeast(1f)).toLong() + 1_000L)
             }
         }
+    }
+    private val callback = object : Animatable2.AnimationCallback() {
+        override fun onAnimationEnd(drawable: Drawable?) { completeDrawing() }
     }
 
     init {
@@ -91,6 +72,7 @@ internal class LaunchLogoView(
         importantForAccessibility = IMPORTANT_FOR_ACCESSIBILITY_NO_HIDE_DESCENDANTS
         val side = (288f * resources.displayMetrics.density).toInt()
         addView(icon, LayoutParams(side, side, Gravity.CENTER))
+        mark.registerAnimationCallback(callback)
     }
 
     fun reveal() {
@@ -120,14 +102,9 @@ internal class LaunchLogoView(
         if (finished || detached) return
         finished = true
         removeCallbacks(finishDrawing)
-        markAnimation?.removeAllUpdateListeners()
-        markAnimation?.removeAllListeners()
-        markAnimation?.cancel()
-        markAnimation = null
+        mark.unregisterAnimationCallback(callback)
+        mark.stop()
         icon.setImageResource(R.drawable.launch_mark_complete)
-        icon.alpha = 1f
-        icon.scaleX = 1f
-        icon.scaleY = 1f
         completedAt = SystemClock.uptimeMillis()
         onDrawingComplete?.invoke()
         fadeIfReady()
@@ -151,8 +128,8 @@ internal class LaunchLogoView(
         if (scale == 0f) {
             removeOverlay.run()
         } else {
-            // Keep the backdrop opaque until removal, so Home cannot flash behind the mascot.
-            icon.animate().alpha(0f).setDuration(160L * scale.coerceAtLeast(1f)).withEndAction(removeOverlay).start()
+            // Keep the backdrop opaque until removal, so Home cannot flash behind the logo.
+            icon.animate().alpha(0f).setDuration(160L).withEndAction(removeOverlay).start()
             postDelayed(removeOverlay, (160L * scale.coerceAtLeast(1f)).toLong() + 500L)
         }
     }
@@ -164,8 +141,8 @@ internal class LaunchLogoView(
         removeCallbacks(finishDrawing)
         removeCallbacks(fadeOverlay)
         removeCallbacks(removeOverlay)
-        markAnimation?.cancel()
-        markAnimation = null
+        mark.unregisterAnimationCallback(callback)
+        mark.stop()
         icon.animate().cancel()
         onRemoved()
         super.onDetachedFromWindow()
